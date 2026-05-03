@@ -1,0 +1,30 @@
+# Ambientes Virtuais (Virtual Envs)
+.venv/
+.venv
+env/
+venv/
+ENV/
+
+# Arquivos temporários do Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Arquivos e Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDE e Editores de Código
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema Operacional (Windows/Mac)
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Configurações do UV
+.python-version
